@@ -1,0 +1,15 @@
+body{
+    padding: 0;
+    margin: 0;
+    background-color: beige;
+}
+button a{
+    text-decoration: none;
+}
+section{
+    background-color: beige;
+    padding-bottom: 20px;
+    margin-top: 30px;
+    width: 70%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}

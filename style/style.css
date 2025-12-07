@@ -1,0 +1,84 @@
+body{
+    padding: 0;
+    margin: 0;
+    /* background: grey; */
+    border: 10px solid black;
+
+}
+
+nav{
+    /* background-color: darkslategray; */
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 40px;
+    text-align: center;
+
+}
+.underline-hover {
+    text-decoration: none;
+    position: relative;
+    font-size: 60px;
+    color: black;
+}
+.underline-hover::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 3px;
+    background: black;
+    transition: width 0.3s ease;
+}
+.underline-hover:hover::after {
+    width: 100%;
+}
+.img-con{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: forestgreen; */
+
+}
+.dish-def{
+    text-align: center;
+    font-size: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+section{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 0;
+    margin: 0;p
+    /* background-color: powderblue; */
+  
+}
+.recipe-con{
+    /* background-color: goldenrod; */
+    /* font-size: 1.2rem; */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+.instru-con{
+    /* background-color: red; */
+    /* font-size: 1.2rem; */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+.footer-con{
+   background-color: beige;
+   text-align: center;
+   border-radius: 8px;
+   text-decoration: none;
+   text-align: center;
+
+   
+}
+#final-note{
+    text-align: center;
+}
+button a {
+    transform: none;
+    text-decoration: none;
+    border-radius: 5px;
+}
